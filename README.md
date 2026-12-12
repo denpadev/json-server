@@ -425,7 +425,7 @@ Workers hanya mendukung store `memory` dan `supabase` — `file`,
 Bun dan Deno bisa menjalankan `node src/server.js` seperti biasa,
 dengan catatan serupa untuk store yang butuh API Node khusus.
 
-### VPS biasa
+### VPS 
 
 Cukup jalankan sebagai proses Node, misalnya lewat systemd atau PM2:
 
