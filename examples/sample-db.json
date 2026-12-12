@@ -1,0 +1,9 @@
+{
+  "users": [
+    { "id": 1, "name": "Andi Saputra", "email": "andi@example.com", "role": "admin", "age": 29 },
+    { "id": 2, "name": "Budi Santoso", "email": "budi@example.com", "role": "editor", "age": 34 }
+  ],
+  "posts": [
+    { "id": 1, "userId": 1, "title": "Halo dunia", "body": "Ini contoh data awal.", "views": 128 }
+  ]
+}

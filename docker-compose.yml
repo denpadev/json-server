@@ -1,0 +1,23 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      # STORE=file | sqlite | memory | supabase | mongo | sql
+      STORE: file
+      DB_FILE: /app/database/database.json
+      # Login admin (disarankan untuk production):
+      # ADMIN_USER: admin
+      # ADMIN_PASSWORD_HASH: pbkdf2$210000$...$...   (buat via: npm run hash-password)
+      # AUTH_SECRET: ganti-dengan-string-acak-kuat
+      # REQUIRE_AUTH: "true"
+      # API_KEY: ganti-dengan-rahasia-kuat
+    volumes:
+      - ./database:/app/database
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/health"]
+      interval: 30s
+      timeout: 3s
+      retries: 3

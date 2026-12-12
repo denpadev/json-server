@@ -1,0 +1,13 @@
+{
+  "name": "sql-bridge-mysql-example",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Contoh bridge HTTP -> MySQL/MariaDB (phpMyAdmin) untuk json-server modern mode STORE=sql. Driver mysql2 hanya diinstall di folder ini.",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "mysql2": "^3.11.0"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "json-server",
+  "version": "2.1.0",
+  "description": "Mock REST API & database ringan tanpa dependensi inti — CRUD lengkap, dashboard admin dengan login, jalan di lokal, Docker, Vercel, Workers, Supabase, MongoDB, MySQL/PostgreSQL.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./store": "./src/store/index.js",
+    "./app": "./src/app.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "hash-password": "node scripts/hash-password.mjs",
+    "check": "node --check src/server.js && node --check src/app.js && node --check src/router.js && node --check src/auth.js && node --check src/store/mongo.js && node --check scripts/hash-password.mjs && node --check worker.js && node --check api/index.js"
+  },
+  "keywords": [
+    "json-server", "mock-api", "rest", "crud", "sqlite", "supabase",
+    "mongodb", "mongoose", "mysql", "postgresql", "vercel", "zero-dependency"
+  ],
+  "author": "denpadev",
+  "license": "ISC",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "src",
+    "api",
+    "worker.js",
+    "index.js",
+    "supabase"
+  ]
+}
